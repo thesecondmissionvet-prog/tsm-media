@@ -13,9 +13,9 @@ For TikTok, @thesecondmission.vet. Files judged as they sit in /tmp/tt/x; mp4, c
 | rating-can-still-be-no | PASS WITH NOTES |
 | eligible-not-entitled | PASS WITH NOTES |
 | laptop-in-the-truck | PASS WITH NOTES |
-| built-this-for-you | BLOCK (mp4 only) |
-| months-back-counselor | BLOCK (mp4 only) |
-| six-million-veterans | BLOCK (mp4 only) |
+| built-this-for-you | PASS WITH NOTES |
+| months-back-counselor | PASS WITH NOTES |
+| six-million-veterans | PASS WITH NOTES |
 
 ## All videos
 1. No "Comment VRE" on screen, in my own transcript of each sound track, or in any caption or title. The old ask is gone at every cut and the end card starts clean.
@@ -65,16 +65,16 @@ HUMANIZED sha256 5b2a6cac81f1e9b138e816a4c00a410591dc2b83c1be6287ee480fc9175fc42
 
 ## thirteen-months: PASS WITH NOTES
 
-PASS sha256 eb9bfeb8bced7b84625b44eda46c95f34a55b2d182b6875cfb4952bc79eabdae thirteen-months/thirteen-months.mp4
+PASS sha256 3adf9c0316cd1effee95ec7cc76e5e94607909abcf83fed3edb1c3989494e259 thirteen-months/thirteen-months.mp4
 PASS sha256 c9e9c4add3a29aafe4494cbcdae38616792c60e054eca0b5aae51e8cb1fd2802 thirteen-months/caption.txt
 PASS sha256 e0a037071a3d98bfef847b3be07724dd29bb7bac3dccd0789c9f14d3f66ad796 thirteen-months/title.txt
-APP SCREEN sha256 eb9bfeb8bced7b84625b44eda46c95f34a55b2d182b6875cfb4952bc79eabdae Smart Review 19.5 to 28.0 check 6b53d9cc
+APP SCREEN sha256 3adf9c0316cd1effee95ec7cc76e5e94607909abcf83fed3edb1c3989494e259 Smart Review 19.5 to 28.0 check a3b92fa0
 HUMANIZED sha256 c9e9c4add3a29aafe4494cbcdae38616792c60e054eca0b5aae51e8cb1fd2802 thirteen-months/caption.txt check f52f009a
 HUMANIZED sha256 e0a037071a3d98bfef847b3be07724dd29bb7bac3dccd0789c9f14d3f66ad796 thirteen-months/title.txt check 09e48dcc
 
-1. Frame 0 carries "13 months to".
-2. About 24.23 to 24.37 s: faint smear on the neck where the label was. Hard to see.
-3. About 21.5 s: a blank cream edge of the old card, about 20 px a side, shows around the new card. No old text or names.
+1. Second look, new mp4. Cream edge at 21.5 s and the neck smear near 24.3 s are gone.
+2. 22.7 to 23.0 s and 23.6 to 23.8 s: a short flat ledge at the bottom of the beard where the label rows were filled. Seen enlarged, not at phone size.
+3. Frame 0 carries "13 months to".
 4. caption.txt: "paying for ... a monthly payment" reads oddly.
 
 ## full-time-job-masters: PASS WITH NOTES
@@ -103,16 +103,17 @@ HUMANIZED sha256 16c607f816d503006f172ecd5fed3f0dd1077bfe82b8b185976082192b9e122
 
 ## eligible-not-entitled: PASS WITH NOTES
 
-PASS sha256 1d7fff59c3fd56889f1b719aed00ce5d3f97ea2a78b8716ccea0b15b2e110d6f eligible-not-entitled/eligible-not-entitled.mp4
+PASS sha256 5a38adf2481553ea45f5cb9238c3fc9b8f17d9c1881cd602d582e4b376b3cfc8 eligible-not-entitled/eligible-not-entitled.mp4
 PASS sha256 4c285e54ec37f9443924cbfa7fa96aaababb8fe74f98625d0783caf5061c26b2 eligible-not-entitled/caption.txt
 PASS sha256 a33a22dde26e38dc34d35e1740aa2ffa6b46ebc8030dd717e54474f75f608667 eligible-not-entitled/title.txt
-APP SCREEN sha256 1d7fff59c3fd56889f1b719aed00ce5d3f97ea2a78b8716ccea0b15b2e110d6f Smart Review 17.0 to 24.5 check ac74a8f3
+APP SCREEN sha256 5a38adf2481553ea45f5cb9238c3fc9b8f17d9c1881cd602d582e4b376b3cfc8 Smart Review 17.0 to 24.5 check 66b462fb
 HUMANIZED sha256 4c285e54ec37f9443924cbfa7fa96aaababb8fe74f98625d0783caf5061c26b2 eligible-not-entitled/caption.txt check e7bdf472
 HUMANIZED sha256 a33a22dde26e38dc34d35e1740aa2ffa6b46ebc8030dd717e54474f75f608667 eligible-not-entitled/title.txt check ea7f926f
 
-1. About 19.5 to 23.5 s: small dark curls by the cross and a faint ghost at 19.67 s where the label was. Small on a dark shirt.
-2. About 19.3 s: a blank edge of the old card shows around the new card.
-3. The FY2025 sentence is the approved one and the source line is there.
+1. Second look, new mp4. Cream edge at 19.3 s is gone.
+2. About 19.6 s: a soft smoothed patch across the moving forearm for three frames. Faint at phone size and reads as motion blur.
+3. About 22.2 to 23.6 s: tiny dark curls under the cross for a few frames. Frame by frame only.
+4. The FY2025 sentence is the approved one and the source line is there.
 
 ## laptop-in-the-truck: PASS WITH NOTES
 
@@ -127,42 +128,48 @@ HUMANIZED sha256 39a0717f1ac0a43c0d472865b4ef158564a11dda2ad756aba3b29ac7803d97f
 2. Frame 0 carries "me a $1,000".
 3. caption.txt keeps "It isn't automatic", a softener D211 would cut.
 
-## built-this-for-you: BLOCK (mp4 only)
+## built-this-for-you: PASS WITH NOTES
 
-BLOCK built-this-for-you/built-this-for-you.mp4
+PASS sha256 5a97a85961c01e678bfd662d2511aad1bb70205ee274e54c96c6f2bc61689feb built-this-for-you/built-this-for-you.mp4
 PASS sha256 75cb8fb50be7d5381d571d436bfddeaf3be28c6070f81db0e4942fa34206ad93 built-this-for-you/caption.txt
 PASS sha256 d1b22cd8ce57cd43131968420c8714d2bdd7217a0b9fd061eb22dfacfb860f4e built-this-for-you/title.txt
+APP SCREEN sha256 5a97a85961c01e678bfd662d2511aad1bb70205ee274e54c96c6f2bc61689feb Smart Review 10.0 to 16.0, Smart Practice 16.0 to 21.5 check e101777f
 HUMANIZED sha256 75cb8fb50be7d5381d571d436bfddeaf3be28c6070f81db0e4942fa34206ad93 built-this-for-you/caption.txt check 528cb0eb
 HUMANIZED sha256 d1b22cd8ce57cd43131968420c8714d2bdd7217a0b9fd061eb22dfacfb860f4e built-this-for-you/title.txt check 36e0f97a
 
-1. BLOCK built-this-for-you/built-this-for-you.mp4, 20.133 to 20.167 s: a hard edged, skin colored bar shaped like the removed label sits across the neckline and black shirt for two frames. Rule: D203, a defect a viewer would notice (damaged picture). Same pass: the notched smear on the neckline at about 12.9, 13.8 and 16.5 s. The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
-2. About 11.96 s: a blank edge of the old card shows around the new card.
+1. Second look, new mp4. The block is cleared: no bar at 20.133 to 20.167 s, the smears near 12.9, 13.8 and 16.5 s are gone, and so is the cream edge at 11.96 s.
+2. About 10.2 to 11.5, 16.2 to 17.3 and 18.5 s: a few pixels of stepped edge or light specks along the neckline. Frame by frame only.
 
-## months-back-counselor: BLOCK (mp4 only)
+## months-back-counselor: PASS WITH NOTES
 
-BLOCK months-back-counselor/months-back-counselor.mp4
+PASS sha256 d690d89a4fe7fdb3b76d1565df04cef25ee2ba5ae23992d2d25b1f97b98cb3db months-back-counselor/months-back-counselor.mp4
 PASS sha256 3a445b0c1144e170ba0cc02b7aead530d79ba3a35cf38d9277fd1b214ecf2255 months-back-counselor/caption.txt
 PASS sha256 4917d5a60d543e8ce48b46d941bbd4c3960d78e4aa25f34c8104342801168bbb months-back-counselor/title.txt
+APP SCREEN sha256 d690d89a4fe7fdb3b76d1565df04cef25ee2ba5ae23992d2d25b1f97b98cb3db Smart Review 21.0 to 29.0 check 6befe6e4
 HUMANIZED sha256 3a445b0c1144e170ba0cc02b7aead530d79ba3a35cf38d9277fd1b214ecf2255 months-back-counselor/caption.txt check 9ac54bf1
 HUMANIZED sha256 4917d5a60d543e8ce48b46d941bbd4c3960d78e4aa25f34c8104342801168bbb months-back-counselor/title.txt check ce69d5ea
 
-1. BLOCK months-back-counselor/months-back-counselor.mp4, 21.167 to 21.267 s: a brown block in the shape of the removed label shows on the neck, then the shirt, for about four frames. Rule: D203, a defect a viewer would notice (damaged picture). The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
+1. Second look, new mp4. The block is cleared: no brown block at 21.167 to 21.267 s, and no new mark that I saw.
 2. Frame 0 carries "months of my".
 
-## six-million-veterans: BLOCK (mp4 only)
+## six-million-veterans: PASS WITH NOTES
 
-BLOCK six-million-veterans/six-million-veterans.mp4
-PASS sha256 d4085470d608ed851cb932a723c1996cca85a2171449912a9e3714059bbb5e32 six-million-veterans/caption.txt
-PASS sha256 95254cbe9afec88723ba5db7c4de6f243e5575da93391cbf27143ba7595b3138 six-million-veterans/title.txt
-HUMANIZED sha256 d4085470d608ed851cb932a723c1996cca85a2171449912a9e3714059bbb5e32 six-million-veterans/caption.txt check f56d9724
-HUMANIZED sha256 95254cbe9afec88723ba5db7c4de6f243e5575da93391cbf27143ba7595b3138 six-million-veterans/title.txt check 55210e19
+PASS sha256 8960124b6b01bb42be9332814c353e25fb0554266358b5c3ce42a969abb7cc5d six-million-veterans/six-million-veterans.mp4
+PASS sha256 f7f145c389608bc587de5e6ab04e4186aa5b051a135a0ba1e813d0991979b8b9 six-million-veterans/caption.txt
+PASS sha256 e0204cc03cbcb0f778e58ec1b1c729ee86b5545be7b5572084254b3724105abb six-million-veterans/title.txt
+APP SCREEN sha256 8960124b6b01bb42be9332814c353e25fb0554266358b5c3ce42a969abb7cc5d Smart Review 26.5 to 34.5 check 98a65b93
+HUMANIZED sha256 f7f145c389608bc587de5e6ab04e4186aa5b051a135a0ba1e813d0991979b8b9 six-million-veterans/caption.txt check a3e7c63b
+HUMANIZED sha256 e0204cc03cbcb0f778e58ec1b1c729ee86b5545be7b5572084254b3724105abb six-million-veterans/title.txt check 41e3e3ce
 
-1. BLOCK six-million-veterans/six-million-veterans.mp4, 26.500 s: one frame has a dark, blue and green glitch bar across the neck where the label was. Rule: D203, a defect a viewer would notice (damaged picture). The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
-2. title.txt and the on screen headline say "6.3 million veterans" without "receiving VA disability compensation", which the verified line asks for. It is the cover already passed and posted, and caption line 1 has the full form. Worth fixing in the title; for the COO.
-3. caption.txt: "paying for ... a monthly payment" reads oddly.
+1. Second look, new mp4. The block is cleared: 26.500 s is clean.
+2. Fixed: title.txt now says "6.3 million veterans receive VA disability compensation", matching the FY2025 compensation line; 88 of 90 characters, rechecked and passed. Its "Under 200,000 applied" is the FY2025 count, and caption line 1 gives the year. The headline on the picture is unchanged and already posted.
+3. Fixed: caption.txt now reads "paying for my college and my school equipment, and I get a monthly payment while I'm in school." Rechecked and passed.
 
 ## What I checked
 Stills once a second over every video; old against new through each app pop; the label rows at 10 frames a second, with the suspect spots at every frame; frames at the cover and at each end card cut; my own speech transcripts. Read: playbooks/reviewer.md, business-rules.md, verified-facts.md (every public line; not the internal reference section), D223, D226, D227, D232; D85, D182, D203, D211, D215 and D233 as the playbook and business rules state them.
 
 ## Not checked
 The bio link and account settings, how TikTok's buttons sit over the picture, VA web pages, the live app, and color against the posted Instagram files on a phone screen. APP SCREEN lines are the maker's runs; each sha256 matches its file and I did not rerun the tool.
+
+## Second look at the five remade mp4s
+Caption and title hashes match the lines above. Each sound track is identical to the version judged before (audio stream MD5), so no "Comment VRE" came back. Label rows read at every frame of every label span; every frame at the card from about a second before each tap to just after; spot frames enlarged and at phone width. Outside the label rows and the card area the picture matches the earlier version. No mark is one I expect a veteran to notice on a phone at normal speed. APP SCREEN lines are the maker's runs; each sha256 matches its file and I did not rerun the tool.
