@@ -1,0 +1,168 @@
+# Reviewer: eleven TikTok videos, night of December 24 to 25, 2026
+
+For TikTok, @thesecondmission.vet. Files judged as they sit in /tmp/tt/x; mp4, caption and title hashes match SHA256SUMS. Nothing posted, edited, committed or pushed. A PASS covers the file. It is not permission to post.
+
+## Verdicts
+| Video | Verdict |
+|---|---|
+| ask-the-rulebook | PASS WITH NOTES |
+| four-thousand-a-month | PASS WITH NOTES |
+| found-a-job | PASS WITH NOTES |
+| thirteen-months | PASS WITH NOTES |
+| full-time-job-masters | PASS WITH NOTES |
+| rating-can-still-be-no | PASS WITH NOTES |
+| eligible-not-entitled | PASS WITH NOTES |
+| laptop-in-the-truck | PASS WITH NOTES |
+| built-this-for-you | BLOCK (mp4 only) |
+| months-back-counselor | BLOCK (mp4 only) |
+| six-million-veterans | BLOCK (mp4 only) |
+
+## All videos
+1. No "Comment VRE" on screen, in my own transcript of each sound track, or in any caption or title. The old ask is gone at every cut and the end card starts clean.
+2. Captions: caution wording, "Not affiliated with the VA. Not legal or medical advice.", four hashtags, no app price, no "you write every word", no dash, no "interview". The trademark line is in the two captions that use the term. Titles are 37 to 68 characters.
+3. copylint: 0 blocks. Its price warnings are Kevin's own figures; the stat warning is the approved sentence.
+4. The label is gone and I saw no other small print. The end card is the file passed on December 24 (tools/tiktok/end-card.png), including its free Money math tile, which shows no figure.
+5. Frame 0 is the cover. Where its caption comes from later in the shot, it shows for one frame only; those fragments are noted per video.
+
+## ask-the-rulebook: PASS WITH NOTES
+
+PASS sha256 8a01c1c53c55df9b5d83c7f74f4e8fde20a821353b2d39f11b7401453f126f60 ask-the-rulebook/ask-the-rulebook.mp4
+PASS sha256 c0c8164180e267a09bddd7e07eed6c5cb92b220526d4ee3fea30570c16e67b94 ask-the-rulebook/caption.txt
+PASS sha256 57ac21b600ec46d9928a2523477b5a7d2501de9b040131a89532eea26bc87ab3 ask-the-rulebook/title.txt
+APP SCREEN sha256 8a01c1c53c55df9b5d83c7f74f4e8fde20a821353b2d39f11b7401453f126f60 Ask 5.0 to 13.5 check 1b60c35e
+HUMANIZED sha256 c0c8164180e267a09bddd7e07eed6c5cb92b220526d4ee3fea30570c16e67b94 ask-the-rulebook/caption.txt check 03d504b4
+HUMANIZED sha256 57ac21b600ec46d9928a2523477b5a7d2501de9b040131a89532eea26bc87ab3 ask-the-rulebook/title.txt check 895e425a reason: the title is the headline already on the picture in the passed story clips
+
+1. Ask, about 5.0 to 13.5 s. One Ask answer is on screen, not two, with its sources card. It is a Smart Answer, not the library entry alreadyEmployedOrDegree that the App screens line names. Its facts trace to the 28-1902w, employment handicap and D223 lines, the test is worded as "Part of what gets looked at", the whole answer shows, and it passed on December 24 (review/engine/2026-12-24-app-launch.md). A strict reading of the App screens line is the COO's call.
+2. Ask, about 6 to 13 s. The answer rests about 7 s for about 70 words. Too short to read through.
+3. caption.txt line 3 says "VR&E Companion"; D80 names the app The Second Mission.
+4. title.txt is unchanged from its draft. I ran the humanizer check with a reason and accept it.
+
+## four-thousand-a-month: PASS WITH NOTES
+
+PASS sha256 16a38de7816dad27f8da80d6cd47403e5b6d361efb040023f4182a9530692d5e four-thousand-a-month/four-thousand-a-month.mp4
+PASS sha256 c2da3aa6dac87b018ed53af1d6314106a751055a49a488a3c6b5754fe9bd56cf four-thousand-a-month/caption.txt
+PASS sha256 8521bcef9c1ae12093650784dab90e71a6376d834f09e14ef8789826eee2e2d0 four-thousand-a-month/title.txt
+APP SCREEN sha256 16a38de7816dad27f8da80d6cd47403e5b6d361efb040023f4182a9530692d5e Smart Review 24.5 to 33.5 check e10eed44
+HUMANIZED sha256 c2da3aa6dac87b018ed53af1d6314106a751055a49a488a3c6b5754fe9bd56cf four-thousand-a-month/caption.txt check e575de9a
+HUMANIZED sha256 8521bcef9c1ae12093650784dab90e71a6376d834f09e14ef8789826eee2e2d0 four-thousand-a-month/title.txt check 5c2b49aa
+
+1. Frame 0 (the cover) carries a later caption, "me almost $4,000"; frames 1 and 2 have none.
+2. Proof crops show $3,975.00 and a date; D182 leaves the exact record on the proof.
+3. Caption does not call the pop's answer made up. It is not presented as a customer's.
+
+## found-a-job: PASS WITH NOTES
+
+PASS sha256 6f9f757de7f564cb7d2ceb0394d03acbe877817becba45c9808433a2ddc734ac found-a-job/found-a-job.mp4
+PASS sha256 6fd5da840f9ef46ee11c4c01d71c5d1f47c98fee084f1d4f575490094bcc222c found-a-job/caption.txt
+PASS sha256 5b2a6cac81f1e9b138e816a4c00a410591dc2b83c1be6287ee480fc9175fc420 found-a-job/title.txt
+APP SCREEN sha256 6f9f757de7f564cb7d2ceb0394d03acbe877817becba45c9808433a2ddc734ac Smart Review 11.0 to 21.0 check 222ffe34
+HUMANIZED sha256 6fd5da840f9ef46ee11c4c01d71c5d1f47c98fee084f1d4f575490094bcc222c found-a-job/caption.txt check e1764072
+HUMANIZED sha256 5b2a6cac81f1e9b138e816a4c00a410591dc2b83c1be6287ee480fc9175fc420 found-a-job/title.txt check 8ce8110f
+
+1. Frame 0 (the cover) carries the caption "of the military,", a fragment.
+2. Skin reads warm and ruddy after the color conversion. Look, not a block.
+
+## thirteen-months: PASS WITH NOTES
+
+PASS sha256 eb9bfeb8bced7b84625b44eda46c95f34a55b2d182b6875cfb4952bc79eabdae thirteen-months/thirteen-months.mp4
+PASS sha256 c9e9c4add3a29aafe4494cbcdae38616792c60e054eca0b5aae51e8cb1fd2802 thirteen-months/caption.txt
+PASS sha256 e0a037071a3d98bfef847b3be07724dd29bb7bac3dccd0789c9f14d3f66ad796 thirteen-months/title.txt
+APP SCREEN sha256 eb9bfeb8bced7b84625b44eda46c95f34a55b2d182b6875cfb4952bc79eabdae Smart Review 19.5 to 28.0 check 6b53d9cc
+HUMANIZED sha256 c9e9c4add3a29aafe4494cbcdae38616792c60e054eca0b5aae51e8cb1fd2802 thirteen-months/caption.txt check f52f009a
+HUMANIZED sha256 e0a037071a3d98bfef847b3be07724dd29bb7bac3dccd0789c9f14d3f66ad796 thirteen-months/title.txt check 09e48dcc
+
+1. Frame 0 carries "13 months to".
+2. About 24.23 to 24.37 s: faint smear on the neck where the label was. Hard to see.
+3. About 21.5 s: a blank cream edge of the old card, about 20 px a side, shows around the new card. No old text or names.
+4. caption.txt: "paying for ... a monthly payment" reads oddly.
+
+## full-time-job-masters: PASS WITH NOTES
+
+PASS sha256 87c63c891a0abdbb688e225af4093f139a79790c168d8d59fa7b954371829f67 full-time-job-masters/full-time-job-masters.mp4
+PASS sha256 d9668f428acea8a53fc18df4aba05709d31855a29b43c2dc55ad14944bb13d92 full-time-job-masters/caption.txt
+PASS sha256 649b43fa43cba44c37d4d15785400260ad8ee46688b8eab73a2307a50f75e6af full-time-job-masters/title.txt
+APP SCREEN sha256 87c63c891a0abdbb688e225af4093f139a79790c168d8d59fa7b954371829f67 Smart Review 17.5 to 27.0 check 08c8034f
+HUMANIZED sha256 d9668f428acea8a53fc18df4aba05709d31855a29b43c2dc55ad14944bb13d92 full-time-job-masters/caption.txt check a5bde9a4
+HUMANIZED sha256 649b43fa43cba44c37d4d15785400260ad8ee46688b8eab73a2307a50f75e6af full-time-job-masters/title.txt check 8281fe92
+
+1. caption.txt names 38 CFR and M28C in other words than the D177 line. Both are verified sources. The master's wording is Kevin's own statement (D187 addendum).
+2. Caption does not call the pop's answer made up.
+
+## rating-can-still-be-no: PASS WITH NOTES
+
+PASS sha256 d4388652d7dab04c16adaecb68e9c9e0488775f9a9f83211b4a11c7b094840f6 rating-can-still-be-no/rating-can-still-be-no.mp4
+PASS sha256 d6713828a10658a2a0cc28cbe731b13ae07cba9f6919fd5debe49590e752f427 rating-can-still-be-no/caption.txt
+PASS sha256 16c607f816d503006f172ecd5fed3f0dd1077bfe82b8b185976082192b9e122e rating-can-still-be-no/title.txt
+APP SCREEN sha256 d4388652d7dab04c16adaecb68e9c9e0488775f9a9f83211b4a11c7b094840f6 Smart Practice 13.5 to 21.0 check d0a32c02
+HUMANIZED sha256 d6713828a10658a2a0cc28cbe731b13ae07cba9f6919fd5debe49590e752f427 rating-can-still-be-no/caption.txt check 4c6a1841
+HUMANIZED sha256 16c607f816d503006f172ecd5fed3f0dd1077bfe82b8b185976082192b9e122e rating-can-still-be-no/title.txt check fa38a13d
+
+1. 17.66 to 21.13 s is silent: about 1.3 s on the follow up card, then the 2.2 s end card. A tighter cut would help.
+2. Follow up question is neutral ("if at all") and the screen says a plain no is a complete reply.
+
+## eligible-not-entitled: PASS WITH NOTES
+
+PASS sha256 1d7fff59c3fd56889f1b719aed00ce5d3f97ea2a78b8716ccea0b15b2e110d6f eligible-not-entitled/eligible-not-entitled.mp4
+PASS sha256 4c285e54ec37f9443924cbfa7fa96aaababb8fe74f98625d0783caf5061c26b2 eligible-not-entitled/caption.txt
+PASS sha256 a33a22dde26e38dc34d35e1740aa2ffa6b46ebc8030dd717e54474f75f608667 eligible-not-entitled/title.txt
+APP SCREEN sha256 1d7fff59c3fd56889f1b719aed00ce5d3f97ea2a78b8716ccea0b15b2e110d6f Smart Review 17.0 to 24.5 check ac74a8f3
+HUMANIZED sha256 4c285e54ec37f9443924cbfa7fa96aaababb8fe74f98625d0783caf5061c26b2 eligible-not-entitled/caption.txt check e7bdf472
+HUMANIZED sha256 a33a22dde26e38dc34d35e1740aa2ffa6b46ebc8030dd717e54474f75f608667 eligible-not-entitled/title.txt check ea7f926f
+
+1. About 19.5 to 23.5 s: small dark curls by the cross and a faint ghost at 19.67 s where the label was. Small on a dark shirt.
+2. About 19.3 s: a blank edge of the old card shows around the new card.
+3. The FY2025 sentence is the approved one and the source line is there.
+
+## laptop-in-the-truck: PASS WITH NOTES
+
+PASS sha256 2d76f2f8680bc5cf67c3d8abf3ba254c2da219751b7cde8b09414fa5db9f9e9f laptop-in-the-truck/laptop-in-the-truck.mp4
+PASS sha256 925fc5c1882517964a109fe02428713c9e320733835af59f1902caab10a0adde laptop-in-the-truck/caption.txt
+PASS sha256 39a0717f1ac0a43c0d472865b4ef158564a11dda2ad756aba3b29ac7803d97f9 laptop-in-the-truck/title.txt
+APP SCREEN sha256 2d76f2f8680bc5cf67c3d8abf3ba254c2da219751b7cde8b09414fa5db9f9e9f Smart Review 24.0 to 32.5 check 984eefb4
+HUMANIZED sha256 925fc5c1882517964a109fe02428713c9e320733835af59f1902caab10a0adde laptop-in-the-truck/caption.txt check bd34883a
+HUMANIZED sha256 39a0717f1ac0a43c0d472865b4ef158564a11dda2ad756aba3b29ac7803d97f9 laptop-in-the-truck/title.txt check bdc3e828
+
+1. About 2.5 s: the headline sits over the top of the parts list. Same as the posted Reel. Serial numbers on the list are blacked out.
+2. Frame 0 carries "me a $1,000".
+3. caption.txt keeps "It isn't automatic", a softener D211 would cut.
+
+## built-this-for-you: BLOCK (mp4 only)
+
+BLOCK built-this-for-you/built-this-for-you.mp4
+PASS sha256 75cb8fb50be7d5381d571d436bfddeaf3be28c6070f81db0e4942fa34206ad93 built-this-for-you/caption.txt
+PASS sha256 d1b22cd8ce57cd43131968420c8714d2bdd7217a0b9fd061eb22dfacfb860f4e built-this-for-you/title.txt
+HUMANIZED sha256 75cb8fb50be7d5381d571d436bfddeaf3be28c6070f81db0e4942fa34206ad93 built-this-for-you/caption.txt check 528cb0eb
+HUMANIZED sha256 d1b22cd8ce57cd43131968420c8714d2bdd7217a0b9fd061eb22dfacfb860f4e built-this-for-you/title.txt check 36e0f97a
+
+1. BLOCK built-this-for-you/built-this-for-you.mp4, 20.133 to 20.167 s: a hard edged, skin colored bar shaped like the removed label sits across the neckline and black shirt for two frames. Rule: D203, a defect a viewer would notice (damaged picture). Same pass: the notched smear on the neckline at about 12.9, 13.8 and 16.5 s. The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
+2. About 11.96 s: a blank edge of the old card shows around the new card.
+
+## months-back-counselor: BLOCK (mp4 only)
+
+BLOCK months-back-counselor/months-back-counselor.mp4
+PASS sha256 3a445b0c1144e170ba0cc02b7aead530d79ba3a35cf38d9277fd1b214ecf2255 months-back-counselor/caption.txt
+PASS sha256 4917d5a60d543e8ce48b46d941bbd4c3960d78e4aa25f34c8104342801168bbb months-back-counselor/title.txt
+HUMANIZED sha256 3a445b0c1144e170ba0cc02b7aead530d79ba3a35cf38d9277fd1b214ecf2255 months-back-counselor/caption.txt check 9ac54bf1
+HUMANIZED sha256 4917d5a60d543e8ce48b46d941bbd4c3960d78e4aa25f34c8104342801168bbb months-back-counselor/title.txt check ce69d5ea
+
+1. BLOCK months-back-counselor/months-back-counselor.mp4, 21.167 to 21.267 s: a brown block in the shape of the removed label shows on the neck, then the shirt, for about four frames. Rule: D203, a defect a viewer would notice (damaged picture). The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
+2. Frame 0 carries "months of my".
+
+## six-million-veterans: BLOCK (mp4 only)
+
+BLOCK six-million-veterans/six-million-veterans.mp4
+PASS sha256 d4085470d608ed851cb932a723c1996cca85a2171449912a9e3714059bbb5e32 six-million-veterans/caption.txt
+PASS sha256 95254cbe9afec88723ba5db7c4de6f243e5575da93391cbf27143ba7595b3138 six-million-veterans/title.txt
+HUMANIZED sha256 d4085470d608ed851cb932a723c1996cca85a2171449912a9e3714059bbb5e32 six-million-veterans/caption.txt check f56d9724
+HUMANIZED sha256 95254cbe9afec88723ba5db7c4de6f243e5575da93391cbf27143ba7595b3138 six-million-veterans/title.txt check 55210e19
+
+1. BLOCK six-million-veterans/six-million-veterans.mp4, 26.500 s: one frame has a dark, blue and green glitch bar across the neck where the label was. Rule: D203, a defect a viewer would notice (damaged picture). The author fixes the fill and renders again; the new mp4 needs a new pass and a new APP SCREEN line.
+2. title.txt and the on screen headline say "6.3 million veterans" without "receiving VA disability compensation", which the verified line asks for. It is the cover already passed and posted, and caption line 1 has the full form. Worth fixing in the title; for the COO.
+3. caption.txt: "paying for ... a monthly payment" reads oddly.
+
+## What I checked
+Stills once a second over every video; old against new through each app pop; the label rows at 10 frames a second, with the suspect spots at every frame; frames at the cover and at each end card cut; my own speech transcripts. Read: playbooks/reviewer.md, business-rules.md, verified-facts.md (every public line; not the internal reference section), D223, D226, D227, D232; D85, D182, D203, D211, D215 and D233 as the playbook and business rules state them.
+
+## Not checked
+The bio link and account settings, how TikTok's buttons sit over the picture, VA web pages, the live app, and color against the posted Instagram files on a phone screen. APP SCREEN lines are the maker's runs; each sha256 matches its file and I did not rerun the tool.
