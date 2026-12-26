@@ -2,7 +2,7 @@ Google "second mission vre app" before your VR&E evaluation. This is the AI answ
 
 At my own evaluation, they asked me about every single disability I'd ever claimed and had me tie each one back to work. That was hard, so I built an app for it.
 
-You practice the questions a counselor may ask, and it asks about the parts you left vague. If your counselor goes quiet, it shows you who to contact next. Your office's phone and email are free.
+You practice the questions a counselor may ask, and it asks about the parts you left vague. If your counselor goes quiet, it shows you who to call, who to email and who to try next, all free.
 
 A counselor decides who gets in.
 
