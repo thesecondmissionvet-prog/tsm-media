@@ -1,8 +1,10 @@
-Is your VR&E answer too vague? Google "does the second mission vre app tell me if my answer is too vague." This is the AI answer that came up.
+Going through VR&E alone? Google "is there an app to help me prepare for my vre evaluation second mission." This is the AI answer that came up.
 
-You write "some days are harder" and you know exactly what you mean. Your counselor wasn't there. The app picks out that line, then asks how often it happens, if it does, and when it last did.
+I went through VR&E myself. They asked about every single disability I'd ever claimed, and I had to tie each one back to work. That was hard, so I built an app for it.
 
-If nothing changed at work, say so. That counts as an answer. Your first review is free.
+You practice the questions a counselor may ask, and it catches the parts you left vague. All 8 steps are mapped out. If your counselor goes quiet, it shows you who to contact next. Ask it a VR&E question and it shows you where the answer came from.
+
+It's free to start and it never asks for your VA login.
 
 A counselor decides who gets in.
 
