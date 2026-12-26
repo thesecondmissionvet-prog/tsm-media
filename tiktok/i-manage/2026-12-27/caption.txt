@@ -1,0 +1,11 @@
+During my VR&E evaluation, they asked me about every single disability I've ever claimed, and I had to tie each one back to work.
+
+VR&E is the VA program for veterans whose service connected disabilities get in the way of work. Your counselor goes over your form with you and decides if you're entitled. Some veterans have paid thousands of dollars for help with a VA claim, but you're the only one who can explain your own answers.
+
+So I built an app that reads what you typed and tells you when you may be downplaying it. Then it keeps asking. If it really is mild, just say so. The veteran in these slides is made up, but I bet a lot of you would've typed the same thing.
+
+Not affiliated with the VA. Not legal or medical advice.
+
+#VREbenefits #Chapter31 #veterans
+
+Get the app. The link is in my bio.
